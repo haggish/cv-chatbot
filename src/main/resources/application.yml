@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: cv-chatbot
+  ai:
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY}
+      chat:
+        options:
+          model: claude-sonnet-4-5
+          temperature: 0.3
+          max-tokens: 1024
+    openai:
+      api-key: ${OPENAI_API_KEY:placeholder}
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.0
+          max-tokens: 50
+
+cv-bot:
+  candidate-name: "Mika Salminen"
+  cv-resource: "classpath:cv/my-cv.pdf"
+  rag:
+    top-k: 4
+    similarity-threshold: 0.6
+
+logging:
+  level:
+    org.springframework.ai: INFO
