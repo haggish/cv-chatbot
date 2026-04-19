@@ -22,7 +22,7 @@ cv-bot:
   cv-resource: "classpath:cv/my-cv.pdf"
   rag:
     top-k: 4
-    similarity-threshold: 0.6
+    similarity-threshold: 0.3
 
 logging:
   level:
